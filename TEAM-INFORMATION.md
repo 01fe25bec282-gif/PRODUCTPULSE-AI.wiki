@@ -6,4 +6,4 @@
 |   3   | Arpita G                 | 01fe25bec282 | 01fe25bec282@kletech.ac.in   | 8123788605   |
 |   4   | Bhavana S                | 01fe25bec285 | 01fe25bec285@kletech.ac.in   | 9035913270   |
 |   5   | Apoorva                  | 01fe25bec326 | 01fe25bec326@kletech.ac.in   | 9902235787   |
-|   6   | Nitya                    | 01fe25bec314 | 01fe25bec314@kletech.ac.in   | 8660531041   |
+|   6   | Nitya                    | 01fe25bec314 | 01fe25bec314@kletech.ac.in   | 8660531041   | 
